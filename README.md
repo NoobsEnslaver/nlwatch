@@ -13,19 +13,19 @@ Usage of ./nlwatch:
   -addrs string
         list of addr masks (CIDR), comma separated ('all' for all events, no events by default). Example: -addrs 127.0.0.0/8,192.168.0.0/16
   -chan-size int
-        optimization - increase for intensive scenarious, default: 20 (default 20)
+        optimization - increase for intensive scenarious (default 20)
   -format string
-        human|json, default: human (default "human")
+        human|json (default "human")
   -link-info-fields string
-        statistics,parent_index,flags,slave_type,oper_state,encap_type,xdp,all_multi,alias,master_index,tx_q_len,hw_addr,vfs,phys_switch_id,promisc,name,type,parent_dev,alt_names,mtu,index,perm_hw_addr,group,net_ns_id,prot_info,multi (default "name,flags")
+        vfs,encap_type,alt_names,master_index,tx_q_len,name,type,multi,statistics,parent_index,index,flags,hw_addr,slave_type,net_ns_id,phys_switch_id,mtu,perm_hw_addr,parent_dev,oper_state,prot_info,xdp,all_multi,promisc,alias,group (default "name,flags")
   -links string
         list of monitored links ('all' for all links, no events by default). Example: -links eth0,eth1
   -list-addrs
-        list existing addrs before updates, default: true (default true)
+        list existing addrs before updates (default true)
   -list-links
-        list existing links before updates, default: true (default true)
+        list existing links before updates (default true)
   -list-routes
-        list existing routes before updates, default: true (default true)
+        list existing routes before updates (default true)
   -nss string
         list of monitored network namespaces (comma separated), 'host' for current ns. Example: -ns host,data (default "host")
   -recv-timeout int
@@ -33,9 +33,9 @@ Usage of ./nlwatch:
   -routes string
         list of route dest masks (CIDR), comma separated ('all' for all events). Example: -addrs 127.0.0.0/8,192.168.0.0/16
   -show-diff
-        colorize diff, default: true (default true)
+        colorize diff (default true)
   -skip-empty-diff
-        don't report events where changed fields are filtered, default: true (default true)
+        don't report events where changed fields are filtered (default true)
 ```
 
 ## Пример

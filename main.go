@@ -52,17 +52,17 @@ var linkFieldsMap map[string]bool = map[string]bool{
 
 var nssFlag *string = flag.String("nss", "host", "list of monitored network namespaces (comma separated), 'host' for current ns. Example: -ns host,data")
 var linksFlag *string = flag.String("links", "", "list of monitored links ('all' for all links, no events by default). Example: -links eth0,eth1")
-var listLinksFlag *bool = flag.Bool("list-links", true, "list existing links before updates, default: true")
+var listLinksFlag *bool = flag.Bool("list-links", true, "list existing links before updates")
 var addrsFlag *string = flag.String("addrs", "", "list of addr masks (CIDR), comma separated ('all' for all events, no events by default). Example: -addrs 127.0.0.0/8,192.168.0.0/16")
-var listAddrsFlag *bool = flag.Bool("list-addrs", true, "list existing addrs before updates, default: true")
+var listAddrsFlag *bool = flag.Bool("list-addrs", true, "list existing addrs before updates")
 var routesFlag *string = flag.String("routes", "", "list of route dest masks (CIDR), comma separated ('all' for all events). Example: -addrs 127.0.0.0/8,192.168.0.0/16")
-var listRoutesFlag *bool = flag.Bool("list-routes", true, "list existing routes before updates, default: true")
+var listRoutesFlag *bool = flag.Bool("list-routes", true, "list existing routes before updates")
 var recvTimeoutFlag *int64 = flag.Int64("recv-timeout", 0, "netlink connection param, in seconds")
-var chanSizeFlag *int = flag.Int("chan-size", 20, "optimization - increase for intensive scenarious, default: 20")
-var formatFlag *string = flag.String("format", "human", "human|json, default: human")
+var chanSizeFlag *int = flag.Int("chan-size", 20, "optimization - increase for intensive scenarious")
+var formatFlag *string = flag.String("format", "human", "human|json")
 var linkInfoFieldsFlag *string = flag.String("link-info-fields", "name,flags", strings.Join(mapKeys(linkFieldsMap), ","))
-var showDiffFlag *bool = flag.Bool("show-diff", true, "colorize diff, default: true")
-var skipEmptyDiffFlag *bool = flag.Bool("skip-empty-diff", true, "don't report events where changed fields are filtered, default: true")
+var showDiffFlag *bool = flag.Bool("show-diff", true, "colorize diff")
+var skipEmptyDiffFlag *bool = flag.Bool("skip-empty-diff", true, "don't report events where changed fields are filtered")
 
 // ----------------- Data types ----------------------
 type AddrUpdate struct {
